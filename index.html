@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d16">
+  <title>NEXUS — Diagnóstico de desempenho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXUS</span></a>
+    <nav class="nav">
+      <a href="#painel">Painel</a><a href="#recursos">Monitoramento</a><a href="#guia">Guias</a><a href="#faq">Perguntas frequentes</a>
+    </nav>
+    <a class="button button-small" href="#painel">Acessar diagnóstico</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">SEU PC, EM TEMPO REAL</p>
+        <h1>Conheça o limite.<br>Domine o <span>desempenho.</span></h1>
+        <p class="lead">Temperatura, carga e energia em uma visão precisa do seu PC. O NEXUS transforma números em contexto para você compreender cada componente.</p>
+        <div class="actions"><a class="button" href="#painel">Acessar diagnóstico</a><a class="button button-ghost" href="#recursos">Explorar o painel</a></div>
+        <p class="fine-print">Monitoramento claro. Decisões melhores. Controle total.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="chip-glow"></div>
+        <div class="chip"><span>PROCESSADOR</span><b>CPU</b><i></i></div>
+        <div class="hero-stats">
+          <div><small>TEMPERATURA</small><strong>78 <small>°C</small></strong></div>
+          <div><small>FREQUÊNCIA</small><strong>5,18 <small>GHz</small></strong></div>
+          <div><small>USO</small><strong>64<small>%</small></strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker"><span>◈ LEITURAS EM TEMPO REAL</span><span>◈ ALTA PRECISÃO</span><span>◈ DADOS ORGANIZADOS</span></div>
+
+    <section class="section-wrap dashboard-section" id="painel">
+      <p class="eyebrow">01 / VISÃO GERAL</p>
+      <div class="section-heading"><div><h2>Seu PC inteiro. Em um só lugar.</h2><p>Um painel feito para você acompanhar o hardware e entender o comportamento do sistema.</p></div><span class="live"><i></i> SISTEMA MONITORADO</span></div>
+      <div class="panel">
+        <div class="panel-top"><div><span class="tiny-label">NEXUS / OVERVIEW</span><h3>Central de componentes</h3></div><div class="panel-controls"><span>● TEMPO REAL</span><span>☷ Personalizar</span></div></div>
+        <div class="metrics-grid">
+          <article class="metric-card blue"><div class="metric-title">◉ CPU <span>PROCESSADOR</span></div><strong>78<small>°C</small></strong><p>Temperatura atual</p><div class="meter"><i style="width:72%"></i></div><footer><span>Uso 64%</span><span>5,18 GHz</span></footer></article>
+          <article class="metric-card purple"><div class="metric-title">◉ GPU <span>GRÁFICOS</span></div><strong>68<small>°C</small></strong><p>Temperatura atual</p><div class="meter"><i style="width:58%"></i></div><footer><span>Uso 48%</span><span>87% carga</span></footer></article>
+          <article class="metric-card green"><div class="metric-title">▤ MEMÓRIA RAM <span>SISTEMA</span></div><strong>19,8<small> GB</small></strong><p>Memória em uso</p><div class="meter"><i style="width:64%"></i></div><footer><span>Disponível</span><span>12,2 GB</span></footer></article>
+        </div>
+        <div class="charts-grid">
+          <article class="chart-card wide"><div class="card-heading"><h4>Temperatura dos componentes</h4><span>1h　 6h　 24h</span></div><div class="chart"><svg viewBox="0 0 600 150" preserveAspectRatio="none"><g class="grid-lines"><path d="M0 25H600M0 65H600M0 105H600M0 145H600"/></g><path class="line-blue" d="M0 104 C60 98 75 100 120 92 S190 91 230 84 S300 91 350 77 S430 80 480 63 S550 70 600 45"/><path class="line-purple" d="M0 119 C70 115 90 108 140 111 S220 102 270 105 S330 95 380 100 S450 92 500 83 S560 90 600 78"/></svg><div class="axis"><span>10:00</span><span>11:00</span><span>12:00</span><span>13:00</span><span>14:00</span></div></div></article>
+          <article class="chart-card"><div class="card-heading"><h4>Utilização</h4><span>Agora</span></div><div class="chart"><svg viewBox="0 0 260 150" preserveAspectRatio="none"><g class="grid-lines"><path d="M0 25H260M0 65H260M0 105H260M0 145H260"/></g><path class="line-blue" d="M0 125 L30 115 55 120 80 90 105 96 130 70 155 82 180 48 205 55 230 25 260 35"/><path class="line-purple" d="M0 135 L30 128 55 110 80 118 105 85 130 95 155 70 180 80 205 50 230 62 260 45"/></svg></div></article>
+        </div>
+        <div class="bottom-grid">
+          <article class="mini-card"><h4>◈ Armazenamento</h4><strong>74%</strong><div class="meter"><i style="width:74%"></i></div><p>Espaço utilizado</p></article>
+          <article class="mini-card"><h4>⌁ Refrigeração</h4><strong>34 <small>°C</small></strong><p>Temperatura média</p></article>
+          <article class="mini-card"><h4>ϟ Energia do sistema</h4><strong>408 <small>W</small></strong><p>Consumo estimado</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap resources" id="recursos">
+      <p class="eyebrow">02 / COMPONENTES</p><h2>Nenhum componente fora do radar.</h2><p class="section-intro">Os dados do seu hardware ficam organizados em cartões objetivos, sem excesso de informação.</p>
+      <div class="resource-grid">
+        <article><b>▣ Processador</b><p>Temperatura, uso, frequência e potência em um só lugar.</p><span>78 °C / 5,18 GHz</span></article>
+        <article><b>▧ Placa de vídeo</b><p>Uso gráfico, temperatura e memória dedicada.</p><span>GPU / 68 °C</span></article>
+        <article><b>▤ Memória RAM</b><p>Memória utilizada, disponível e percentual de ocupação.</p><span>19,8 / 32,0 GB</span></article>
+        <article><b>▱ SSD + HD</b><p>Armazenamento, atividade e espaço disponível.</p><span>Saúde / atividade</span></article>
+        <article><b>❄ Refrigeração</b><p>Leituras térmicas para acompanhar o resfriamento.</p><span>34 °C / sensores</span></article>
+        <article><b>ϟ Energia</b><p>Consumo estimado e informações de alimentação.</p><span>408 W / sistema</span></article>
+      </div>
+    </section>
+
+    <section class="section-wrap insight">
+      <div><p class="eyebrow">03 / INTELIGÊNCIA VISUAL</p><h2>Um número informa.<br>Uma curva explica.</h2><p>Visualize tendências, compare leituras e perceba mudanças no comportamento do computador.</p><ul><li>Compare uso e temperatura.</li><li>Encontre padrões ao longo do tempo.</li><li>Entenda o contexto de cada leitura.</li></ul></div>
+      <div class="insight-chart"><div class="card-heading"><h4>Temperatura / histórico</h4><span>Últimas 6 horas</span></div><div class="chart"><svg viewBox="0 0 500 180" preserveAspectRatio="none"><g class="grid-lines"><path d="M0 30H500M0 75H500M0 120H500M0 165H500"/></g><path class="line-blue" d="M0 125 C60 120 80 112 130 116 S210 98 250 100 S310 70 360 78 S430 48 500 35"/><path class="line-purple" d="M0 145 C60 140 90 130 130 137 S210 120 260 125 S320 102 360 112 S430 94 500 85"/></svg></div><div class="insight-values"><span>CPU <b>78 °C</b></span><span>GPU <b>68 °C</b></span><span>ALERTA <b>88 °C</b></span></div></div>
+    </section>
+
+    <section class="section-wrap alerts">
+      <article class="alert-box"><p class="eyebrow">◈ ATENÇÃO AO QUE IMPORTA</p><h3>CPU — atenção térmica</h3><p>Temperatura elevada em comparação com a média recente.</p><span>● Leitura ilustrativa</span><hr><h3>GPU — comportamento estável</h3><p>Uso e temperatura dentro do padrão apresentado.</p></article>
+      <div><p class="eyebrow">04 / ALERTAS INTELIGENTES</p><h2>Saiba quando olhar mais de perto.</h2><p>Leituras fáceis de entender. Alertas úteis e contexto para você agir com mais segurança quando algo merece atenção.</p><a class="button button-ghost" href="#guia">Explorar diagnóstico</a></div>
+    </section>
+
+    <section class="section-wrap process" id="guia"><p class="eyebrow">05 / MÉTODO NEXUS</p><h2>Da visão geral ao diagnóstico.</h2><p class="section-intro">Uma leitura clara, organizada e pensada para acompanhar seu hardware.</p><div class="steps"><article><b>01</b><h3>Observe o conjunto</h3><p>Veja as principais informações em um painel centralizado.</p></article><article><b>02</b><h3>Investigue a origem</h3><p>Compare sensores e identifique o que merece atenção.</p></article><article><b>03</b><h3>Guarde a evidência</h3><p>Acompanhe o histórico para entender a evolução.</p></article></div></section>
+
+    <section class="section-wrap performance"><div><p class="eyebrow">06 / HISTÓRICO</p><h2>O desempenho deixa rastros. Não perca nenhum.</h2><p>Compare leituras ao longo do tempo e entenda como seu computador se comporta em diferentes situações.</p><a class="button button-ghost" href="#painel">Ver histórico de desempenho</a></div><div class="history"><div class="card-heading"><h4>Resumo de desempenho</h4><span>Exportar dados</span></div><table><thead><tr><th>Período</th><th>CPU</th><th>GPU</th><th>RAM</th></tr></thead><tbody><tr><td>10:00</td><td>54 °C</td><td>48 °C</td><td>42%</td></tr><tr><td>11:00</td><td>61 °C</td><td>51 °C</td><td>48%</td></tr><tr><td>12:00</td><td>68 °C</td><td>56 °C</td><td>56%</td></tr><tr><td>13:00</td><td>78 °C</td><td>68 °C</td><td>64%</td></tr></tbody></table></div></section>
+
+    <section class="section-wrap compatibility" id="sobre"><p class="eyebrow">07 / COMPATIBILIDADE</p><h2>Feito para máquinas de verdade.</h2><p class="section-intro">Uma interface leve, com informações apresentadas de forma direta.</p><div class="compat-grid"><article><b>▣</b><h3>Windows 10 e 11</h3><p>Compatível com sistemas atuais.</p></article><article><b>⌘</b><h3>Seu hardware, sua linguagem</h3><p>Visualização organizada para diferentes componentes.</p></article><article><b>▣</b><h3>Seu acesso ao seu PC.</h3><p>Seus dados de monitoramento em um só painel.</p></article></div></section>
+
+    <section class="section-wrap faq" id="faq"><div><p class="eyebrow">08 / DÚVIDAS COMUNS</p><h2>Antes de abrir o painel.</h2><p>O que você precisa saber para começar a acompanhar seu computador.</p></div><div class="faq-list">
+      <details open><summary>O monitoramento mostra meu computador?</summary><p>Sim. A interface foi pensada para reunir leituras dos sensores disponíveis no seu equipamento.</p></details>
+      <details><summary>O NEXUS funciona em qualquer computador?</summary><p>As leituras dependem dos sensores e do suporte oferecido pelo hardware e pelo sistema operacional.</p></details>
+      <details><summary>Posso acompanhar as temperaturas?</summary><p>Sim, desde que o sensor correspondente esteja disponível para o programa de monitoramento.</p></details>
+      <details><summary>O que acontece se um sensor não estiver disponível?</summary><p>O componente pode aparecer sem leitura. Isso não significa necessariamente que exista um problema.</p></details>
+      <details><summary>Posso registrar minhas leituras?</summary><p>O painel de exemplo apresenta uma área de histórico que pode ser conectada a uma fonte real de dados.</p></details>
+    </div></section>
+
+    <section class="cta"><p class="eyebrow">NEXUS / DIAGNÓSTICO</p><h2>Seu próximo diagnóstico<br>começa com clareza.</h2><p>Conheça o comportamento do seu computador, acompanhe informações importantes e tenha uma visão mais completa do sistema.</p><div class="actions"><a class="button" href="#painel">Acessar diagnóstico</a><a class="button button-ghost" href="#faq">Ver dúvidas</a></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXUS</span></a><p>MONITORAMENTO CLARO. DECISÕES MELHORES.</p><div><a href="#painel">Painel</a><a href="#recursos">Recursos</a><a href="#sobre">Informações</a></div></footer>
+</body>
+</html>
