@@ -122,6 +122,11 @@ a {
   color: var(--blue);
 }
 
+.nav a.active {
+  color: var(--blue);
+  font-weight: 700;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -890,5 +895,127 @@ a {
 
   .cta h2 {
     font-size: 29px;
+  }
+}
+
+/* Página de histórico */
+.data-hero {
+  padding-bottom: 20px;
+}
+
+.data-hero h1 {
+  font: 600 clamp(32px, 4vw, 46px) / 1.1 'Space Grotesk';
+  letter-spacing: -0.04em;
+  margin: 0 0 16px;
+}
+
+.data-stats {
+  padding-top: 0;
+  padding-bottom: 20px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.data-table-section {
+  padding-top: 0;
+}
+
+.data-table-section .panel {
+  padding: 20px;
+}
+
+.toolbar {
+  margin: 16px 0 12px;
+}
+
+.toolbar input[type="search"] {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 6px;
+  border: 1px solid #2b3c54;
+  background: #111c2c;
+  color: var(--text);
+  font: 400 12px 'DM Sans', sans-serif;
+  outline: none;
+}
+
+.toolbar input[type="search"]:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #4b91ff33;
+}
+
+.data-table-wrap {
+  max-height: 520px;
+  overflow: auto;
+  border: 1px solid #1c2c42;
+  border-radius: 7px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  text-align: left;
+  min-width: 720px;
+}
+
+.data-table thead th {
+  position: sticky;
+  top: 0;
+  background: #101b2b;
+  color: #8ea3bd;
+  font-weight: 600;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  padding: 12px 10px;
+  border-bottom: 1px solid #2b3c54;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.data-table tbody td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #16233a;
+  color: #c9d6e8;
+  white-space: nowrap;
+}
+
+.data-table tbody tr:nth-child(even) td {
+  background: #0d1626;
+}
+
+.data-table tbody tr:hover td {
+  background: #14243a;
+}
+
+.data-table td.empty {
+  color: #4d5f76;
+}
+
+.data-table td small {
+  color: #687a93;
+  font-size: 9px;
+}
+
+.card-heading a {
+  font-size: 8px;
+  color: #71839b;
+}
+
+.card-heading a:hover {
+  color: var(--blue);
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
   }
 }
